@@ -1,0 +1,19 @@
+{
+  "abi": 1,
+  "id": "listenbrainz",
+  "name": "ListenBrainz",
+  "version": "1.0.0",
+  "description": "Scrobbles the current track to ListenBrainz",
+  "permissions": ["http", "exec", "keymap", "credentials"],
+  "events": ["app.start", "app.quit", "track.change", "track.scrobble", "playback.state", "playback.stop"],
+  "commands": ["status", "test"],
+  "keys": {
+    "alt+h": "Love or unlove current track on ListenBrainz",
+    "#": "Pin or unpin current track on ListenBrainz",
+    "&": "Toggle ListenBrainz mode"
+  },
+  "fields": [
+    {"key": "token", "label": "ListenBrainz API token", "secret": true},
+    {"key": "username", "label": "ListenBrainz username"}
+  ]
+}
